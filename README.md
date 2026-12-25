@@ -9,9 +9,7 @@
   <a href="CONTRIBUTORS.md"><img src="https://img.shields.io/badge/Contributors-80%2B-orange"></a>
   <a href="https://github.com/NullLabTests/opencog-codespace-demo"><img src="https://img.shields.io/github/last-commit/NullLabTests/opencog-codespace-demo"></a>
   <a href="Dockerfile"><img src="https://img.shields.io/badge/Docker-ready-2496ED?logo=docker"></a>
-  <a href=".github/workflows/verify.yml"><img src="https://img.shields.io/badge/CI-build%20%26%20test-success"></a>
-  <a href=".github/workflows/codeql.yml"><img src="https://img.shields.io/badge/CodeQL-passing-success"></a>
-  <a href="https://discord.gg/vxPc6sz"><img src="https://img.shields.io/badge/Discord-join-5865F2?logo=discord"></a>
+</p>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen"></a>
 </p>
 
@@ -52,7 +50,7 @@ Then create your first atoms:
 | **Persistence** | RocksDB and PostgreSQL backends |
 | **6-language API** | Python, JavaScript, Go, Ruby, Rust, curl — all over WebSocket JSON protocol |
 | **Docker support** | Single-command build and run |
-| **CI/CD** | GitHub Actions workflow builds, starts, and tests the full stack |
+| **Workflow definitions** | Build/test and maintenance workflows are included; the heavy build workflow is manual-only (`workflow_dispatch`) in this snapshot |
 
 ---
 
@@ -202,7 +200,7 @@ All 23 scripts run with `cat <script> | nc localhost 17001`. See [demo/use-cases
 | **REPL Helper** | [repl.sh](repl.sh) | `./repl.sh` — quick telnet with rlwrap |
 | **Health Check** | [docker-healthcheck.sh](docker-healthcheck.sh) | Docker container health probe |
 | **Integration Test** | [test-integration.sh](test-integration.sh) | Full endpoint smoke test |
-| **CI Pipeline** | [.github/workflows/verify.yml](.github/workflows/verify.yml) | Build + test on every push |
+| **Build Workflow** | [.github/workflows/verify.yml](.github/workflows/verify.yml) | Manual build + test (`workflow_dispatch` only) |
 
 ### Build Times
 
